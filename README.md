@@ -1,7 +1,7 @@
 # Awesome-Visual-Tool-Use-Agent
 **Paper List of Visual Tool-Use Agents: Multimodal Models that Act on Images, Videos, Screens, and the Web through Tools**
 
-Maintained by [UCLA NLP](https://github.com/uclanlp) · 🌐 [Website](https://openvlharness.github.io/Awesome-Visual-Tool-Use-Agent/)
+Maintained by [UCLA NLP](https://github.com/uclanlp) · 🌐 [Website](https://openvlharness.github.io/awesome-visual-tool-use-agent/)
 
 🧰 **Companion project:** [OpenVLHarness](https://github.com/uclanlp/OpenVLHarness) ([paper](https://arxiv.org/abs/2610.26860), [project page](https://openvlharness.github.io/)), an open harness for visual agentic tool use with multimodal memory. The benchmark sections below follow its four task domains (grounded perception, visual search and deep research, general VQA and hallucination, spatial reasoning), and the list includes the related work, vision expert models, and foundation models it builds on.
 
