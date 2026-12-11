@@ -92,7 +92,7 @@ Within each section, entries are listed newest-first by arXiv id; entries withou
 - ✏️ [Agentic Visual Generation](#agentic-visual-generation) (20)
 - 🖌️ [Visual Generation Models](#visual-generation-models) (5)
 - 💻 [Code as a Visual Tool](#code-as-a-visual-tool) (3)
-- 🎬 [Video Agents](#video-agents) (8)
+- 🎬 [Video Agents](#video-agents) (9)
 - 🛠️ [Tool Creation](#tool-creation) (5)
 
 **Multimodal Memory**
@@ -4089,6 +4089,20 @@ Within each section, entries are listed newest-first by arXiv id; entries withou
     </details>
 
 ### Video Agents
+
+🔹 [Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/abs/2611.41408)
+- 🔗 **arXiv PDF Link:** [Paper Link](https://arxiv.org/pdf/2611.41408)
+- 💻 **Official Code:** [PMM](https://github.com/Shadow-Weave/PMM) [![Stars](https://img.shields.io/github/stars/Shadow-Weave/PMM?style=social)](https://github.com/Shadow-Weave/PMM)
+- 🌐 **Project Page:** [Link](https://shadow-weave.github.io/PMM/)
+- 👤 **Authors:** Xuanming Shang, Yuhang Han, Yan Shu, Dingning Liu, Li Ding, Tao Qiang, Zhiqi Shao, Zequn Yang, Yanfeng Wang
+- 🗓️ **Date:** 2026-11-30
+- 📑 **Publisher:** arXiv.org
+- 💡 **TL;DR:** Uses Python to search timestamped video memory at multiple time scales and calls a vision model to inspect selected clips when it needs visual evidence.
+- 📝 **Abstract:**
+    <details>
+    <summary>Expand</summary>
+    Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed memory banks or structured graphs and lose details that later questions need. We instead defer this decision to read time. Programmatic Multimodal Memory (PMM) writes a multi-scale temporal memory of timestamped captions and transcripts once, without consolidation, and keeps it aligned with the raw video. Single-round retrieval misses much of the evidence, so a Root model reads this memory with code over multiple turns in a persistent Python REPL. Its programs filter records across days, query a frozen submodel in batches, and inspect raw frames on demand. The Root now decides what matters, yet small open-weight models struggle zero-shot to coordinate code search and frame inspection. We therefore train Qwen3.5-9B as the Root in this REPL with evidence-grounded supervised fine-tuning and outcome-reward reinforcement learning. The resulting PMM-9B gains 12.1 points over its zero-shot version and outperforms every open-source model and agent baseline on all five personal-memory and long-video benchmarks. It also beats standalone GPT-5 and Gemini 2.5 Pro on average, and by nearly 20 points on week-long EgoLifeQA. Open-source baselines that use more input tokens per question than PMM-9B are all less accurate, and those that use fewer score at least 16.6 points lower. Project page: this https URL.
+    </details>
 
 🔹 [Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent](https://arxiv.org/abs/2608.03979)
 - 🔗 **arXiv PDF Link:** [Paper Link](https://arxiv.org/pdf/2608.03979)
